@@ -61,7 +61,7 @@ spec:
           type: RuntimeDefault
       containers:
       - name: kss-client-web-kss
-        image: docker-hosted.sebaoffice.ir/kss-client-web-kss@sha256:ff4da2623cb3831b6804c3c8b2098bb9593e72cc94edefcc16f1406a7d5da8f7
+        image: docker-hosted.sebaoffice.ir/kss-client-web-kss@sha256:8cfdffbe8c214125d36a2341385b249aad49b492579a27c08943d38cad481d7e
         imagePullPolicy: Always
         ports:
         # The image's Dockerfile sets PORT=8000 and EXPOSE 8000.
